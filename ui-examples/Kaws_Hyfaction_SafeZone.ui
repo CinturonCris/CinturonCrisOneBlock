@@ -1,0 +1,128 @@
+$C = "../Common.ui";
+
+$C.@PageOverlay {
+  $C.@Container {
+    Anchor: (Width: 600, Height: 669);
+
+    #Title {
+      Group {
+        Background: (Color: #2a4a2a);
+        Anchor: (Height: 40);
+        Label {
+          Style: (
+            FontSize: 18,
+            RenderBold: true,
+            TextColor: #ffffff,
+            HorizontalAlignment: Center,
+            VerticalAlignment: Center
+          );
+          Text: "SAFEZONE MANAGEMENT";
+          Anchor: (Horizontal: 0, Vertical: 0);
+        }
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+
+      Group {
+        LayoutMode: Left;
+        Anchor: (Height: 30);
+        Padding: (Bottom: 10, Left: 10);
+
+        Label #CurrentChunkInfo {
+          Style: (
+            FontSize: 13,
+            RenderBold: true,
+            TextColor: #aaccff,
+            VerticalAlignment: Center
+          );
+          Anchor: (Vertical: 0);
+          Padding: (Right: 10);
+        }
+
+        Label #SafeZoneStatus {
+          Style: (
+            FontSize: 13,
+            RenderBold: true,
+            VerticalAlignment: Center
+          );
+          Anchor: (Vertical: 0);
+          Padding: (Right: 10);
+        }
+
+        Label #TotalCount {
+          Style: (
+            FontSize: 12,
+            TextColor: #aaaaaa,
+            VerticalAlignment: Center
+          );
+          Anchor: (Vertical: 0);
+        }
+      }
+
+      Group #ChunkInfo {
+        FlexWeight: 1;
+        LayoutMode: Top;
+        Padding: (Left: 10);
+
+        Group #ChunkSection {
+          Anchor: (Bottom: 10);
+          LayoutMode: Top;
+          Visible: true;
+          Background: (Color: #1a3a2a);
+
+          Group #ChunkCards {
+            LayoutMode: Top;
+          }
+        }
+      }
+
+      Group #BottomRow {
+        LayoutMode: Left;
+        Anchor: (Height: 30);
+        Padding: (Top: 5, Left: 10, Right: 10);
+
+        TextButton #BackBtn {
+          Anchor: (Width: 60, Height: 20, Vertical: 0);
+          Style: TextButtonStyle(
+            Default: (
+              LabelStyle: (
+                FontSize: 12,
+                RenderBold: true,
+                TextColor: #aabbcc,
+                HorizontalAlignment: Center,
+                VerticalAlignment: Center
+              )
+            ),
+            Hovered: (
+              LabelStyle: (
+                FontSize: 12,
+                RenderBold: true,
+                TextColor: #ffffff,
+                HorizontalAlignment: Center,
+                VerticalAlignment: Center
+              )
+            ),
+            Sounds: $C.@ButtonSounds
+          );
+          Text: "< Back";
+        }
+
+        Label {
+          FlexWeight: 1;
+        }
+
+        Label {
+          Style: (
+            FontSize: 11,
+            TextColor: #8899aa,
+            VerticalAlignment: Center
+          );
+          Text: "Green = SafeZone | Left Click = Add | Right Click = Remove";
+          Anchor: (Vertical: 0);
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Group #OneblockProgressHud {
+  Anchor: (Width: 280, Height: 32, Left: 20, Top: 100);
+  LayoutMode: Top;
+  Padding: (Horizontal: 12, Vertical: 8);
+
+  Group #Content {
+    LayoutMode: Top;
+    Group #Info {
+      LayoutMode: Top;
+      Label #ProgressLabel {
+        Anchor: (Width: 256, Height: 24);
+        Text: " ";
+        Style: (FontSize: 16, TextColor: #e0e0e0);
+      }
+    }
+  }
+}

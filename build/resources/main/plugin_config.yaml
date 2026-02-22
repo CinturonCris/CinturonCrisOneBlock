@@ -1,0 +1,42 @@
+# ========== CinturonCris Oneblock - Plugin config ==========
+# Edit this file in the plugin data folder (data/plugin_config.yaml after first run).
+
+# ---------- Oneblock ----------
+# Island build limit: each island is (buildLimit x buildLimit) blocks around the oneblock center.
+# Example: 100 = 100x100 area, 150 = 150x150 area.
+# WARNING: Set this BEFORE any player creates their first island (/ob or /is).
+# Changing it after islands exist can cause wrong protection borders or overlapping.
+oneblock:
+  buildLimit: 100
+
+# ---------- Shop (prices) ----------
+# Format: "tab|itemId|displayName|price" (one per line under shopItems).
+# Tabs: ingredient, utilities, food
+# Price: positive number (in-game currency).
+shopItems:
+  - "ingredient|Ingredient_Leather_Light|Light Leather|30"
+  - "ingredient|Ingredient_Hide_Medium|Medium Hide|40"
+  - "ingredient|Ingredient_Hide_Heavy|Heavy Hide|50"
+  - "ingredient|Ingredient_Hide_Storm|Storm Hide|40"
+  - "ingredient|Ingredient_Hide_Soft|Soft Hide|10"
+  - "ingredient|Ingredient_Hide_Dark|Dark Hide|60"
+  - "ingredient|Ingredient_Hide_Prismic|Prismic Hide|90"
+  - "ingredient|Ingredient_Hide_Scaled|Scaled Hide|60"
+  - "ingredient|Ingredient_Voidheart|Voidheart|250"
+  - "ingredient|Ingredient_Sac_Venom|Sac Venom|15"
+  - "ingredient|Ingredient_Void_Essence|Essence of the Void|5"
+  - "ingredient|Ingredient_Bolt_Wool|Bolt Wool|5"
+  - "ingredient|Ingredient_Chitin_Sturdy|Sturdy Chitin|30"
+  - "ingredient|Ingredient_Fabric_Scrap_wool|Wool Scrap|5"
+  - "ingredient|Ingredient_Fire_Essence|Essence of Fire|5"
+  - "ingredient|Ingredient_Ice_Essence|Essence of Ice|5"
+  - "utilities|Weapon_Arrow_Crude|Crude Arrow|2"
+  - "utilities|Weapon_Spellbook_Rekindle_Embers|Grimoire: Rekindle Embers|3000"
+  - "utilities|PortalKey_Jungles|Fragment: Orbis - Tal'Kesi Refuge|2800"
+  - "utilities|PortalKey_Henges|Fragment: Orbis - Silent Henges|2800"
+  - "utilities|Plant_Crop_Mana3|Azure Kelp|30"
+  - "utilities|Plant_Crop_Health3|Blood Leaf|30"
+  - "food|Food_Kebab_Fruit|Kebab Fruit|10"
+  - "food|Food_Kebab_Vegetable|Vegetable Kebab|30"
+  - "food|Food_Egg|Egg|2"
+  - "food|Food_Pie_Pumpkin|Pumpkin Pie|12"

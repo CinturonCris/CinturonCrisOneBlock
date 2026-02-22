@@ -1,0 +1,90 @@
+$C = "../Common.ui";
+
+Group {
+  LayoutMode: Left;
+  Anchor: (Height: 40, Bottom: 4);
+  Padding: (Left: 12, Right: 12, Top: 6, Bottom: 6);
+  Background: (Color: #2a3a4a);
+
+  Label #FactionName {
+    Style: (
+      FontSize: 13,
+      RenderBold: true,
+      TextColor: #ffffff,
+      VerticalAlignment: Center
+    );
+    Text: "FactionName";
+    Anchor: (Width: 180, Vertical: 0);
+  }
+
+  Label #OwnerName {
+    Style: (
+      FontSize: 12,
+      TextColor: #b0c4de,
+      VerticalAlignment: Center
+    );
+    Text: "OwnerName";
+    Anchor: (Width: 120, Vertical: 0);
+  }
+
+  Label #MemberCount {
+    Style: (
+      FontSize: 12,
+      TextColor: #b0c4de,
+      HorizontalAlignment: Center,
+      VerticalAlignment: Center
+    );
+    Text: "0";
+    Anchor: (Width: 70, Vertical: 0);
+  }
+
+  Label #ClaimCount {
+    Style: (
+      FontSize: 12,
+      TextColor: #b0c4de,
+      HorizontalAlignment: Center,
+      VerticalAlignment: Center
+    );
+    Text: "0";
+    Anchor: (Width: 60, Vertical: 0);
+  }
+
+  Label #PowerCount {
+    Style: (
+      FontSize: 12,
+      TextColor: #b0c4de,
+      HorizontalAlignment: Center,
+      VerticalAlignment: Center
+    );
+    Text: "0";
+    Anchor: (Width: 60, Vertical: 0);
+  }
+
+  TextButton #DeleteBtn {
+    Anchor: (Width: 80, Height: 28);
+    Background: (Color: #8a3a3a);
+    Style: TextButtonStyle(
+      Default: (
+        LabelStyle: (
+          FontSize: 11,
+          RenderBold: true,
+          TextColor: #ffffff,
+          HorizontalAlignment: Center,
+          VerticalAlignment: Center
+        )
+      ),
+      Hovered: (
+        Background: (Color: #aa4a4a),
+        LabelStyle: (
+          FontSize: 11,
+          RenderBold: true,
+          TextColor: #ffffff,
+          HorizontalAlignment: Center,
+          VerticalAlignment: Center
+        )
+      ),
+      Sounds: $C.@ButtonSounds
+    );
+    Text: "DELETE";
+  }
+}

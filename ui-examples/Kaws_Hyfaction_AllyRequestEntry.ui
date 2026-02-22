@@ -1,0 +1,81 @@
+$C = "../Common.ui";
+Group {
+  LayoutMode: Left;
+  Anchor: (Height: 36);
+  Background: (Color: #4a4a2a);
+  Padding: (Left: 14, Right: 14, Top: 6, Bottom: 6);
+
+  Label #RequestFactionName {
+    Style: (
+      FontSize: 14,
+      RenderBold: true,
+      TextColor: #ffcc00,
+      VerticalAlignment: Center
+    );
+    Anchor: (Width: 280, Vertical: 0);
+  }
+
+  Label {
+    FlexWeight: 1;
+  }
+
+  TextButton #AcceptAllyBtn {
+    Anchor: (Width: 70, Height: 28, Vertical: 0);
+    Background: (Color: #338833);
+    Style: TextButtonStyle(
+      Default: (
+        LabelStyle: (
+          FontSize: 12,
+          RenderBold: true,
+          TextColor: #ffffff,
+          HorizontalAlignment: Center,
+          VerticalAlignment: Center
+        )
+      ),
+      Hovered: (
+        Background: (Color: #44aa44),
+        LabelStyle: (
+          FontSize: 12,
+          RenderBold: true,
+          TextColor: #ffffff,
+          HorizontalAlignment: Center,
+          VerticalAlignment: Center
+        )
+      ),
+      Sounds: $C.@ButtonSounds
+    );
+    Text: "YES";
+  }
+
+  Group {
+    Anchor: (Width: 10);
+  }
+
+  TextButton #RejectAllyBtn {
+    Anchor: (Width: 70, Height: 28, Vertical: 0);
+    Background: (Color: #883333);
+    Style: TextButtonStyle(
+      Default: (
+        LabelStyle: (
+          FontSize: 12,
+          RenderBold: true,
+          TextColor: #ffffff,
+          HorizontalAlignment: Center,
+          VerticalAlignment: Center
+        )
+      ),
+      Hovered: (
+        Background: (Color: #aa4444),
+        LabelStyle: (
+          FontSize: 12,
+          RenderBold: true,
+          TextColor: #ffffff,
+          HorizontalAlignment: Center,
+          VerticalAlignment: Center
+        )
+      ),
+      Sounds: $C.@ButtonSounds
+    );
+    Text: "NO";
+  }
+}

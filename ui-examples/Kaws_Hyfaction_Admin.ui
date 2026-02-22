@@ -1,0 +1,262 @@
+$C = "../Common.ui";
+
+$C.@PageOverlay {
+  $C.@Container {
+    Anchor: (Width: 540, Height: 380);
+
+    #Title {
+      Group {
+        Background: (Color: #1e3a5e);
+        Anchor: (Height: 48);
+        Label {
+          Style: (
+            FontSize: 20,
+            RenderBold: true,
+            TextColor: #e0e7ff,
+            HorizontalAlignment: Center,
+            VerticalAlignment: Center,
+            LetterSpacing: 1
+          );
+          Text: "ADMIN MENU";
+          Anchor: (Horizontal: 0, Vertical: 0);
+        }
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+      Padding: (Left: 24, Right: 24, Top: 20, Bottom: 20);
+
+      Label #BypassStatus {
+        Style: (
+          FontSize: 14,
+          RenderBold: true,
+          TextColor: #ffffff
+        );
+        Anchor: (Height: 28);
+        Background: (Color: #2a3a4a);
+        Padding: (Left: 12, Right: 12, Top: 8, Bottom: 18);
+      }
+
+      TextButton #SafeZoneGuiBtn {
+        Anchor: (Width: 492, Height: 38);
+        Background: (Color: #4a7a4a);
+        Style: TextButtonStyle(
+          Default: (
+            LabelStyle: (
+              FontSize: 13,
+              RenderBold: true,
+              TextColor: #ffffff,
+              HorizontalAlignment: Center,
+              VerticalAlignment: Center
+            )
+          ),
+          Hovered: (
+            Background: (Color: #5a9a5a),
+            LabelStyle: (
+              FontSize: 13,
+              RenderBold: true,
+              TextColor: #ffffff,
+              HorizontalAlignment: Center,
+              VerticalAlignment: Center
+            )
+          ),
+          Sounds: $C.@ButtonSounds
+        );
+        Text: "MANAGE SAFE ZONES";
+        Padding: (Bottom: 12);
+      }
+
+      TextButton #WarZoneGuiBtn {
+        Anchor: (Width: 492, Height: 38);
+        Background: (Color: #7a4a4a);
+        Style: TextButtonStyle(
+          Default: (
+            LabelStyle: (
+              FontSize: 13,
+              RenderBold: true,
+              TextColor: #ffffff,
+              HorizontalAlignment: Center,
+              VerticalAlignment: Center
+            )
+          ),
+          Hovered: (
+            Background: (Color: #9a5a5a),
+            LabelStyle: (
+              FontSize: 13,
+              RenderBold: true,
+              TextColor: #ffffff,
+              HorizontalAlignment: Center,
+              VerticalAlignment: Center
+            )
+          ),
+          Sounds: $C.@ButtonSounds
+        );
+        Text: "MANAGE WAR ZONES";
+        Padding: (Bottom: 12);
+      }
+
+      TextButton #FactionListGuiBtn {
+        Anchor: (Width: 492, Height: 38);
+        Background: (Color: #8a3a3a);
+        Style: TextButtonStyle(
+          Default: (
+            LabelStyle: (
+              FontSize: 13,
+              RenderBold: true,
+              TextColor: #ffffff,
+              HorizontalAlignment: Center,
+              VerticalAlignment: Center
+            )
+          ),
+          Hovered: (
+            Background: (Color: #aa4a4a),
+            LabelStyle: (
+              FontSize: 13,
+              RenderBold: true,
+              TextColor: #ffffff,
+              HorizontalAlignment: Center,
+              VerticalAlignment: Center
+            )
+          ),
+          Sounds: $C.@ButtonSounds
+        );
+        Text: "DELETE FACTIONS";
+        Padding: (Bottom: 12);
+      }
+
+      TextButton #ChunkGuiBtn {
+        Anchor: (Width: 492, Height: 38);
+        Background: (Color: #3d5a7a);
+        Style: TextButtonStyle(
+          Default: (
+            LabelStyle: (
+              FontSize: 13,
+              RenderBold: true,
+              TextColor: #ffffff,
+              HorizontalAlignment: Center,
+              VerticalAlignment: Center
+            )
+          ),
+          Hovered: (
+            Background: (Color: #4d7a9a),
+            LabelStyle: (
+              FontSize: 13,
+              RenderBold: true,
+              TextColor: #ffffff,
+              HorizontalAlignment: Center,
+              VerticalAlignment: Center
+            )
+          ),
+          Sounds: $C.@ButtonSounds
+        );
+        Text: "OPEN CHUNK GUI (Admin Mode)";
+        Padding: (Bottom: 12);
+      }
+
+      TextButton #AdminClaimBtn {
+        Anchor: (Width: 492, Height: 38);
+        Background: (Color: #3d7a3d);
+        Style: TextButtonStyle(
+          Default: (
+            LabelStyle: (
+              FontSize: 13,
+              RenderBold: true,
+              TextColor: #ffffff,
+              HorizontalAlignment: Center,
+              VerticalAlignment: Center
+            )
+          ),
+          Hovered: (
+            Background: (Color: #4d9a4d),
+            LabelStyle: (
+              FontSize: 13,
+              RenderBold: true,
+              TextColor: #ffffff,
+              HorizontalAlignment: Center,
+              VerticalAlignment: Center
+            )
+          ),
+          Sounds: $C.@ButtonSounds
+        );
+        Text: "CLAIM CHUNK (Unlimited)";
+        Padding: (Bottom: 12);
+      }
+
+      TextButton #AdminUnclaimBtn {
+        Anchor: (Width: 492, Height: 38);
+        Background: (Color: #7a3a3a);
+        Style: TextButtonStyle(
+          Default: (
+            LabelStyle: (
+              FontSize: 13,
+              RenderBold: true,
+              TextColor: #ffffff,
+              HorizontalAlignment: Center,
+              VerticalAlignment: Center
+            )
+          ),
+          Hovered: (
+            Background: (Color: #9a4a4a),
+            LabelStyle: (
+              FontSize: 13,
+              RenderBold: true,
+              TextColor: #ffffff,
+              HorizontalAlignment: Center,
+              VerticalAlignment: Center
+            )
+          ),
+          Sounds: $C.@ButtonSounds
+        );
+        Text: "UNCLAIM CHUNK";
+        Padding: (Bottom: 12);
+      }
+
+      TextButton #ToggleBypassBtn {
+        Anchor: (Width: 492, Height: 38);
+        Background: (Color: #5a5a5a);
+        Style: TextButtonStyle(
+          Default: (
+            LabelStyle: (
+              FontSize: 13,
+              RenderBold: true,
+              TextColor: #ffffff,
+              HorizontalAlignment: Center,
+              VerticalAlignment: Center
+            )
+          ),
+          Hovered: (
+            Background: (Color: #6a6a6a),
+            LabelStyle: (
+              FontSize: 13,
+              RenderBold: true,
+              TextColor: #ffffff,
+              HorizontalAlignment: Center,
+              VerticalAlignment: Center
+            )
+          ),
+          Sounds: $C.@ButtonSounds
+        );
+        Text: "TOGGLE BYPASS (Edit Any Chunk)";
+        Padding: (Bottom: 12);
+      }
+
+      Label {
+        FlexWeight: 1;
+      }
+
+      Label {
+        Style: (
+          FontSize: 10,
+          TextColor: #8899aa,
+          HorizontalAlignment: Center
+        );
+        Text: "OP or hyfaction.admin permission required";
+        Anchor: (Height: 22);
+        Padding: (Top: 8);
+      }
+    }
+  }
+}
+
+$C.@BackButton {}

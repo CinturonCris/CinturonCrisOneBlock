@@ -1,0 +1,27 @@
+$C = "../Common.ui";
+
+Group {
+  LayoutMode: Top;
+  Anchor: (Width: 584, Height: 44);
+  Background: (Color: #2a3a4a);
+  Padding: (Left: 12, Right: 12, Top: 8, Bottom: 4);
+
+  Label #CommandText {
+    Style: (
+      FontSize: 14,
+      RenderBold: true,
+      TextColor: #4da6ff
+    );
+    Anchor: (Width: 584, Height: 20);
+    Padding: (Left: 8, Top: 4);
+  }
+
+  Label #DescriptionText {
+    Style: (
+      FontSize: 12,
+      TextColor: #b0c4de
+    );
+    Anchor: (Width: 584, Height: 16);
+    Padding: (Left: 12, Bottom: 4);
+  }
+}

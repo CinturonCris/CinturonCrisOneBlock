@@ -1,0 +1,252 @@
+$C = "../Common.ui";
+
+$C.@PageOverlay {
+  $C.@Container {
+    Anchor: (Width: 700, Height: 650);
+
+    #Title {
+      Group {
+        Background: (Color: #1e3a5e);
+        Anchor: (Height: 48);
+        Padding: (Left: 20, Right: 20);
+        Label {
+          Style: (
+            FontSize: 20,
+            RenderBold: true,
+            TextColor: #ffffff,
+            HorizontalAlignment: Center,
+            
+          );
+          Text: "WIKI - FACTIONS";
+          Anchor: (Horizontal: 0, Vertical: 0);
+        }
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+      Padding: (Left: 24, Right: 24, Top: 20, Bottom: 20);
+
+      Group #ContentSection {
+        LayoutMode: TopScrolling;
+        FlexWeight: 1;
+        Background: (Color: #1a2a3a);
+        Padding: (Left: 16, Right: 16, Top: 16, Bottom: 16);
+        ScrollbarStyle: $C.@DefaultScrollbarStyle;
+
+        Label {
+          Style: (
+            FontSize: 18,
+            RenderBold: true,
+            TextColor: #ffffff,
+            
+          );
+          Text: "Creating a Faction:";
+          Anchor: (Width: 620, Height: 28);
+          Padding: (Left: 4, Bottom: 12);
+        }
+
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de,
+            
+          );
+          Text: "1. Use /hf create <name> to create a faction";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "2. You become the Owner automatically";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "3. Invite members with /hf invite <player>";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "4. Members accept with /hf accept";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 8);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "Only one faction per player!";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 16);
+        }
+
+        Label {
+          Style: (
+            FontSize: 18,
+            RenderBold: true,
+            TextColor: #ffffff,
+            
+          );
+          Text: "Faction Roles:";
+          Anchor: (Width: 620, Height: 28);
+          Padding: (Left: 4, Bottom: 12);
+        }
+
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de,
+            
+          );
+          Text: "Owner: Full control, can't be kicked";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "Officer: Can invite, kick members, claim";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "Member: Basic access, can claim if permitted";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 8);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "Owner can promote/demote officers at any time.";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 16);
+        }
+
+        Label {
+          Style: (
+            FontSize: 18,
+            RenderBold: true,
+            TextColor: #ffffff,
+            
+          );
+          Text: "Faction Management:";
+          Anchor: (Width: 620, Height: 28);
+          Padding: (Left: 4, Bottom: 12);
+        }
+
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de,
+            
+          );
+          Text: "Use /hf to open the faction menu";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• View all members and their roles";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Manage alliances and relations";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• View faction power and claims";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Access chunk management";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 8);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "All activities are logged for transparency!";
+          Anchor: (Width: 620);
+          Padding: (Bottom: 16);
+        }
+      }
+
+      Group #BottomRow {
+        LayoutMode: Left;
+        Anchor: (Height: 40);
+        Padding: (Top: 10);
+
+        TextButton #BackBtn {
+          Anchor: (Width: 80, Height: 32, Vertical: 0);
+          Style: TextButtonStyle(
+            Default: (
+              LabelStyle: (
+                FontSize: 13,
+                RenderBold: true,
+                TextColor: #c8d8e8,
+                HorizontalAlignment: Center,
+                
+              )
+            ),
+            Hovered: (
+              Background: (Color: #3a4a5a),
+              LabelStyle: (
+                TextColor: #ffffff
+              )
+            ),
+            Sounds: $C.@ButtonSounds
+          );
+          Text: "< Back";
+        }
+
+        Label {
+          FlexWeight: 1;
+        }
+      }
+    }
+  }
+}
+
+$C.@BackButton {}
+

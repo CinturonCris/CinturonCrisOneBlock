@@ -1,0 +1,265 @@
+$C = "../Common.ui";
+
+$C.@PageOverlay {
+  $C.@Container {
+    Anchor: (Width: 700, Height: 600);
+
+    #Title {
+      Group {
+        Background: (Color: #1e3a5e);
+        Anchor: (Height: 48);
+        Padding: (Left: 20, Right: 20);
+        Label {
+          Style: (
+            FontSize: 20,
+            RenderBold: true,
+            TextColor: #ffffff,
+            HorizontalAlignment: Center,
+            VerticalAlignment: Center
+          );
+          Text: "HYFACTION WIKI";
+          Anchor: (Horizontal: 0, Vertical: 0);
+        }
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+      Padding: (Left: 24, Right: 24, Top: 20, Bottom: 20);
+
+      Label {
+        Style: (
+          FontSize: 14,
+          TextColor: #b0c4de,
+          VerticalAlignment: Center
+        );
+        Text: "Welcome to the Hyfaction Wiki! Click on a topic below to learn more.";
+        Anchor: (Height: 30);
+        Padding: (Bottom: 15);
+      }
+
+      Group #MenuSection {
+        LayoutMode: Top;
+        Background: (Color: #1a2a3a);
+        Padding: (Left: 12, Right: 12, Top: 12, Bottom: 12);
+
+        Label {
+          Style: (
+            FontSize: 16,
+            RenderBold: true,
+            TextColor: #ffffff,
+            VerticalAlignment: Center
+          );
+          Text: "TABLE OF CONTENTS";
+          Anchor: (Height: 28);
+          Padding: (Bottom: 10);
+        }
+
+        TextButton #OverviewBtn {
+          Anchor: (Width: 650, Height: 36);
+          Background: (Color: #3a5a7a);
+          Style: TextButtonStyle(
+            Default: (
+              LabelStyle: (
+                FontSize: 13,
+                RenderBold: true,
+                TextColor: #ffffff,
+                HorizontalAlignment: Center,
+                VerticalAlignment: Center
+              )
+            ),
+            Hovered: (
+              Background: (Color: #4a6a8a),
+              LabelStyle: (
+                TextColor: #e0e7ff
+              )
+            ),
+            Sounds: $C.@ButtonSounds
+          );
+          Text: "1. Overview";
+          Padding: (Bottom: 8);
+        }
+
+        TextButton #FeaturesBtn {
+          Anchor: (Width: 650, Height: 36);
+          Background: (Color: #3a5a7a);
+          Style: TextButtonStyle(
+            Default: (
+              LabelStyle: (
+                FontSize: 13,
+                RenderBold: true,
+                TextColor: #ffffff,
+                HorizontalAlignment: Center,
+                VerticalAlignment: Center
+              )
+            ),
+            Hovered: (
+              Background: (Color: #4a6a8a),
+              LabelStyle: (
+                TextColor: #e0e7ff
+              )
+            ),
+            Sounds: $C.@ButtonSounds
+          );
+          Text: "2. Features";
+          Padding: (Bottom: 8);
+        }
+
+        TextButton #FactionsBtn {
+          Anchor: (Width: 650, Height: 36);
+          Background: (Color: #3a5a7a);
+          Style: TextButtonStyle(
+            Default: (
+              LabelStyle: (
+                FontSize: 13,
+                RenderBold: true,
+                TextColor: #ffffff,
+                HorizontalAlignment: Center,
+                VerticalAlignment: Center
+              )
+            ),
+            Hovered: (
+              Background: (Color: #4a6a8a),
+              LabelStyle: (
+                TextColor: #e0e7ff
+              )
+            ),
+            Sounds: $C.@ButtonSounds
+          );
+          Text: "3. Factions System";
+          Padding: (Bottom: 8);
+        }
+
+        TextButton #ClaimsBtn {
+          Anchor: (Width: 650, Height: 36);
+          Background: (Color: #3a5a7a);
+          Style: TextButtonStyle(
+            Default: (
+              LabelStyle: (
+                FontSize: 13,
+                RenderBold: true,
+                TextColor: #ffffff,
+                HorizontalAlignment: Center,
+                VerticalAlignment: Center
+              )
+            ),
+            Hovered: (
+              Background: (Color: #4a6a8a),
+              LabelStyle: (
+                TextColor: #e0e7ff
+              )
+            ),
+            Sounds: $C.@ButtonSounds
+          );
+          Text: "4. Claims System";
+          Padding: (Bottom: 8);
+        }
+
+        TextButton #AlliancesBtn {
+          Anchor: (Width: 650, Height: 36);
+          Background: (Color: #3a5a7a);
+          Style: TextButtonStyle(
+            Default: (
+              LabelStyle: (
+                FontSize: 13,
+                RenderBold: true,
+                TextColor: #ffffff,
+                HorizontalAlignment: Center,
+                VerticalAlignment: Center
+              )
+            ),
+            Hovered: (
+              Background: (Color: #4a6a8a),
+              LabelStyle: (
+                TextColor: #e0e7ff
+              )
+            ),
+            Sounds: $C.@ButtonSounds
+          );
+          Text: "5. Alliances & Relations";
+          Padding: (Bottom: 8);
+        }
+
+        TextButton #CommandsBtn {
+          Anchor: (Width: 650, Height: 36);
+          Background: (Color: #3a5a7a);
+          Style: TextButtonStyle(
+            Default: (
+              LabelStyle: (
+                FontSize: 13,
+                RenderBold: true,
+                TextColor: #ffffff,
+                HorizontalAlignment: Center,
+                VerticalAlignment: Center
+              )
+            ),
+            Hovered: (
+              Background: (Color: #4a6a8a),
+              LabelStyle: (
+                TextColor: #e0e7ff
+              )
+            ),
+            Sounds: $C.@ButtonSounds
+          );
+          Text: "6. Commands Reference";
+          Padding: (Bottom: 8);
+        }
+
+        TextButton #PermissionsBtn {
+          Anchor: (Width: 650, Height: 36);
+          Background: (Color: #3a5a7a);
+          Style: TextButtonStyle(
+            Default: (
+              LabelStyle: (
+                FontSize: 13,
+                RenderBold: true,
+                TextColor: #ffffff,
+                HorizontalAlignment: Center,
+                VerticalAlignment: Center
+              )
+            ),
+            Hovered: (
+              Background: (Color: #4a6a8a),
+              LabelStyle: (
+                TextColor: #e0e7ff
+              )
+            ),
+            Sounds: $C.@ButtonSounds
+          );
+          Text: "7. Permissions";
+          Padding: (Bottom: 8);
+        }
+
+        TextButton #AdminBtn {
+          Anchor: (Width: 650, Height: 36);
+          Background: (Color: #5a3a3a);
+          Style: TextButtonStyle(
+            Default: (
+              LabelStyle: (
+                FontSize: 13,
+                RenderBold: true,
+                TextColor: #ffffff,
+                HorizontalAlignment: Center,
+                VerticalAlignment: Center
+              )
+            ),
+            Hovered: (
+              Background: (Color: #6a4a4a),
+              LabelStyle: (
+                TextColor: #e0e7ff
+              )
+            ),
+            Sounds: $C.@ButtonSounds
+          );
+          Text: "8. Admin Features";
+        }
+      }
+
+      Label {
+        FlexWeight: 1;
+      }
+    }
+  }
+}
+
+$C.@BackButton {}

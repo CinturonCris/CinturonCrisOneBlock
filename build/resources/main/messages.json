@@ -1,0 +1,30 @@
+{
+  "prefix": {
+    "bracketColor": "FFFFFF",
+    "textColor": "800080",
+    "text": "ONEBLOCK"
+  },
+  "colors": {
+    "error": "FF5555",
+    "success": "55FF55",
+    "info": "FFFFFF",
+    "warning": "FFAA00"
+  },
+  "messages": {
+    "command_only_players": "This command can only be used by players.",
+    "world_not_loaded": "Oneblock world (%s) is not loaded. Create it with: worlds add %s --gen=Void",
+    "cannot_break_another_island": "You cannot break blocks in another player's island. Build limit: 100x100 around your oneblock.",
+    "teleported_to_island": "Teleported to your oneblock island! Break the block to progress.",
+    "could_not_teleport": "Could not teleport: %s",
+    "you_are_not_in_world": "You are not in a world.",
+    "could_not_get_player_ref": "Could not get player reference.",
+    "phase_unlocked": "Phase %d unlocked! You can now get new blocks.",
+    "progress_phase_format": "Phase %d: %d/%d blocks | Total: %d",
+    "progress_hud_title": "Oneblock Progress",
+    "spawn_teleported": "Teleported to spawn.",
+    "spawn_set": "Spawn point set at your current location.",
+    "spawn_not_set": "Spawn point is not set. An admin must use /spawn setspawn first.",
+    "spawn_world_not_loaded": "Spawn world '%s' is not loaded.",
+    "spawn_first_join_teleported": "Welcome! You have been teleported to spawn."
+  }
+}

@@ -1,0 +1,22 @@
+{
+    "Group": "CinturonCrisOneblock",
+    "Name": "CinturonCrisOneblock",
+    "Version": "0.0.2",
+    "Description": "Oneblock plugin with shop and economy. Buy items with in-game currency.",
+    "Authors": [
+        {
+            "Name": "CinturonCris"
+        }
+    ],
+    "Website": "CinturinCris.org",
+    "ServerVersion": "*",
+    "Dependencies": {
+        "Hytale:EntityModule": "*"
+    },
+    "OptionalDependencies": {
+        
+    },
+    "DisabledByDefault": false,
+    "Main": "org.CinturonCris.plugin.CinturonCrisOneblockPlugin",
+    "IncludesAssetPack": true
+}

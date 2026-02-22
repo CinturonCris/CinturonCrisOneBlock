@@ -1,0 +1,102 @@
+# Oneblock: phases with objective (blocks to mine to advance) and block list.
+# When the player mines enough blocks to reach the objective, they advance to the next phase.
+# Add more phases by copying a block (phase_3, phase_4, ...) and setting objective + blocks.
+# objective: number of blocks to mine in this phase before unlocking the next.
+# blocks: list of block IDs that can appear when breaking the oneblock in this phase.
+phase_0:
+  objective: 100
+  blocks:
+    - Rock_Stone
+    - Rock_Stone_Cobble
+    - Wood_Oak_Trunk
+    - Rock_Ledge_Cobble
+    - Rock_Basalt_Cobble
+    - Ore_Mithril_Stone
+    - Ore_Silver_Stone
+    - Soil_Grass_Sunny
+    - Soil_Dirt
+    - Ore_Iron_Basalt
+    - Wood_Amber_Trunk
+    - Wood_Ash_Trunk
+    - Wood_Aspen_Trunk
+    - Wood_Azure_Trunk
+    - Wood_Bamboo_Trunk
+    - Wood_Bamboo_Trunk_Deco
+    - Wood_Banyan_Trunk
+    - Wood_Beech_Trunk
+    - Wood_Birch_Trunk
+    - Wood_Bottletree_Trunk
+    - Wood_Burnt_Trunk
+    - Wood_Camphor_Trunk
+    - Wood_Crystal_Trunk
+    - Wood_Cedar_Trunk
+    - Rock_Sandstone
+phase_1:
+  objective: 200
+  blocks:
+    - Rock_Stone
+    - Rock_Sandstone
+    - Rock_Stone_Cobble
+    - Wood_Oak_Trunk
+    - Rock_Ledge_Cobble
+    - Rock_Basalt_Cobble
+    - Ore_Mithril_Stone
+    - Ore_Silver_Stone
+    - Soil_Grass_Sunny
+    - Soil_Dirt
+    - Ore_Cobalt_Sandstone
+    - Ore_Copper_Sandstone
+    - Ore_Gold_Basalt
+    - Ore_Iron_Volcanic
+    - Ore_Onyxium_Basalt
+    - Wood_Amber_Trunk
+    - Wood_Ash_Trunk
+    - Wood_Aspen_Trunk
+    - Wood_Azure_Trunk
+    - Wood_Bamboo_Trunk
+    - Wood_Bamboo_Trunk_Deco
+    - Wood_Banyan_Trunk
+    - Wood_Beech_Trunk
+    - Wood_Birch_Trunk
+    - Wood_Bottletree_Trunk
+    - Wood_Burnt_Trunk
+    - Wood_Camphor_Trunk
+    - Wood_Crystal_Trunk
+    - Wood_Cedar_Trunk
+phase_2:
+  objective: 400
+  blocks:
+    - Rock_Stone
+    - Rock_Sandstone
+    - Rock_Stone_Cobble
+    - Ore_Mithril_Slate
+    - Ore_Silver_Basalt0
+    - Wood_Oak_Trunk
+    - Rock_Ledge_Cobble
+    - Rock_Basalt_Cobble
+    - Ore_Mithril_Stone
+    - Ore_Silver_Stone
+    - Soil_Grass_Sunny
+    - Soil_Dirt
+    - Ore_Cobalt_Sandstone
+    - Ore_Copper_Sandstone
+    - Ore_Gold_Basalt
+    - Ore_Iron_Volcanic
+    - Ore_Onyxium_Basalt
+    - Wood_Amber_Trunk
+    - Wood_Ash_Trunk
+    - Wood_Aspen_Trunk
+    - Wood_Azure_Trunk
+    - Wood_Bamboo_Trunk
+    - Wood_Bamboo_Trunk_Deco
+    - Wood_Banyan_Trunk
+    - Wood_Beech_Trunk
+    - Wood_Birch_Trunk
+    - Wood_Bottletree_Trunk
+    - Wood_Burnt_Trunk
+    - Wood_Camphor_Trunk
+    - Wood_Crystal_Trunk
+    - Wood_Cedar_Trunk
+    - Rock_Sandstone_White
+    - Rock_Sandstone_White_Cobble
+    - Rock_Stone_Mossy

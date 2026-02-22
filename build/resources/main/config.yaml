@@ -1,0 +1,13 @@
+title: "ONEBLOCK"
+refreshSeconds: 1.0
+maxLines: 12
+dividerVisible: true
+lines:
+  - "[#7adfff]        *Welcome to {server}*"
+  - " "
+  - "[#ffd27f]                    *Online: {online}/{max_players}*"
+  - "[#d18bff]      *Player: {player} | Time: {playtime}*"
+  - " "
+  - "[#9fffe0]      * Coordinates: {pos_x} {pos_y} {pos_z}*"
+  - " "
+  - "[#ffb703]          *IP: play.oneblock.com*"

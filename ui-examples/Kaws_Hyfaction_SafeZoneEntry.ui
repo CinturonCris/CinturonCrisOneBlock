@@ -1,0 +1,16 @@
+$C = "../Common.ui";
+Group {
+  LayoutMode: Left;
+  Anchor: (Height: 25, Bottom: 3);
+  Background: (Color: #2a2a2a);
+  Padding: (Top: 3, Bottom: 3, Left: 10, Right: 10);
+
+  Label #ZoneInfo {
+    Style: (
+      FontSize: 12,
+      TextColor: #ffffff,
+      VerticalAlignment: Center
+    );
+    Anchor: (Vertical: 0);
+  }
+}

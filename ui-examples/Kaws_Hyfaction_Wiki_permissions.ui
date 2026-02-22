@@ -1,0 +1,260 @@
+$C = "../Common.ui";
+
+$C.@PageOverlay {
+  $C.@Container {
+    Anchor: (Width: 700, Height: 650);
+
+    #Title {
+      Group {
+        Background: (Color: #1e3a5e);
+        Anchor: (Height: 48);
+        Padding: (Left: 20, Right: 20);
+        Label {
+          Style: (
+            FontSize: 20,
+            RenderBold: true,
+            TextColor: #ffffff,
+            HorizontalAlignment: Center,
+            
+          );
+          Text: "WIKI - PERMISSIONS";
+          Anchor: (Horizontal: 0, Vertical: 0);
+        }
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+      Padding: (Left: 24, Right: 24, Top: 20, Bottom: 20);
+
+      Group #ContentSection {
+        LayoutMode: TopScrolling;
+        FlexWeight: 1;
+        Background: (Color: #1a2a3a);
+        Padding: (Left: 16, Right: 16, Top: 16, Bottom: 16);
+        ScrollbarStyle: $C.@DefaultScrollbarStyle;
+
+        Label {
+          Style: (
+            FontSize: 18,
+            RenderBold: true,
+            TextColor: #ffffff,
+            
+          );
+          Text: "LuckPerms Permissions:";
+          Anchor: (Width: 620, Height: 28);
+          Padding: (Left: 4, Bottom: 12);
+        }
+
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "hyfaction.create - Create factions";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "hyfaction.invite - Invite players";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "hyfaction.claim - Claim chunks";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "hyfaction.unclaim - Unclaim chunks";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "hyfaction.home - Use /hf home";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "hyfaction.sethome - Set faction home";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "hyfaction.kick - Kick members";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "hyfaction.promote - Promote members";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "hyfaction.admin - Admin commands";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 16);
+        }
+
+        Label {
+          Style: (
+            FontSize: 18,
+            RenderBold: true,
+            TextColor: #ffffff,
+            
+          );
+          Text: "Faction Roles:";
+          Anchor: (Width: 620, Height: 28);
+          Padding: (Left: 4, Bottom: 12);
+        }
+
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de,
+            
+          );
+          Text: "Owner: All permissions in faction";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "Officer: Can kick members, invite players";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "Member: Basic faction access";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 8);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "Note: Permissions check both LuckPerms and faction role!";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 16);
+        }
+
+        Label {
+          Style: (
+            FontSize: 18,
+            RenderBold: true,
+            TextColor: #ffffff,
+            
+          );
+          Text: "Example Permission Setup:";
+          Anchor: (Width: 620, Height: 28);
+          Padding: (Left: 4, Bottom: 12);
+        }
+
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de,
+            
+          );
+          Text: "/lp group default permission set hyfaction.create true";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "/lp group vip permission set hyfaction.admin true";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 8);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "Check LuckPerms wiki for detailed permission management!";
+          Anchor: (Width: 620);
+          Padding: (Bottom: 16);
+        }
+      }
+
+      Group #BottomRow {
+        LayoutMode: Left;
+        Anchor: (Height: 40);
+        Padding: (Top: 10);
+
+        TextButton #BackBtn {
+          Anchor: (Width: 80, Height: 32, Vertical: 0);
+          Style: TextButtonStyle(
+            Default: (
+              LabelStyle: (
+                FontSize: 13,
+                RenderBold: true,
+                TextColor: #c8d8e8,
+                HorizontalAlignment: Center,
+                
+              )
+            ),
+            Hovered: (
+              Background: (Color: #3a4a5a),
+              LabelStyle: (
+                TextColor: #ffffff
+              )
+            ),
+            Sounds: $C.@ButtonSounds
+          );
+          Text: "< Back";
+        }
+
+        Label {
+          FlexWeight: 1;
+        }
+      }
+    }
+  }
+}
+
+$C.@BackButton {}
+

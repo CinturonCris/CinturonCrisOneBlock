@@ -1,0 +1,124 @@
+$C = "../Common.ui";
+
+$C.@PageOverlay {
+  $C.@Container {
+    Anchor: (Width: 400, Height: 200);
+
+    Background: (Color: #1a1a1add);
+
+    Group {
+      LayoutMode: Top;
+      Background: (Color: #2a3a4a);
+      Padding: (Left: 24, Right: 24, Top: 20, Bottom: 20);
+      Anchor: (Width: 360, Height: 160);
+
+      Label {
+        Style: (
+          FontSize: 18,
+          RenderBold: true,
+          TextColor: #ffffff,
+          HorizontalAlignment: Center
+        );
+        Text: "CONFIRM DISBAND";
+        Anchor: (Height: 32);
+        Padding: (Bottom: 8);
+      }
+
+      Label #MessageLabel {
+        Style: (
+          FontSize: 14,
+          TextColor: #ffaaaa,
+          HorizontalAlignment: Center
+        );
+        Text: "Are you sure you want to disband your faction?";
+        Anchor: (Height: 28);
+        Padding: (Bottom: 4);
+      }
+
+      Label #MessageLabel2 {
+        Style: (
+          FontSize: 14,
+          TextColor: #ffaaaa,
+          HorizontalAlignment: Center
+        );
+        Text: "This action cannot be undone!";
+        Anchor: (Height: 28);
+        Padding: (Bottom: 16);
+      }
+
+      Group #ButtonRow {
+        LayoutMode: Left;
+        Anchor: (Height: 40);
+        Padding: (Top: 8);
+
+        Label {
+          FlexWeight: 1;
+        }
+
+        TextButton #YesBtn {
+          Anchor: (Width: 100, Height: 36);
+          Background: (Color: #8a2a2a);
+          Style: TextButtonStyle(
+            Default: (
+              LabelStyle: (
+                FontSize: 14,
+                RenderBold: true,
+                TextColor: #ffffff,
+                HorizontalAlignment: Center,
+                VerticalAlignment: Center
+              )
+            ),
+            Hovered: (
+              Background: (Color: #aa4a4a),
+              LabelStyle: (
+                FontSize: 14,
+                RenderBold: true,
+                TextColor: #ffffff,
+                HorizontalAlignment: Center,
+                VerticalAlignment: Center
+              )
+            ),
+            Sounds: $C.@ButtonSounds
+          );
+          Text: "YES";
+        }
+
+        Group {
+          Anchor: (Width: 12);
+        }
+
+        TextButton #NoBtn {
+          Anchor: (Width: 100, Height: 36);
+          Background: (Color: #3a5a4a);
+          Style: TextButtonStyle(
+            Default: (
+              LabelStyle: (
+                FontSize: 14,
+                RenderBold: true,
+                TextColor: #ffffff,
+                HorizontalAlignment: Center,
+                VerticalAlignment: Center
+              )
+            ),
+            Hovered: (
+              Background: (Color: #4a7a6a),
+              LabelStyle: (
+                FontSize: 14,
+                RenderBold: true,
+                TextColor: #ffffff,
+                HorizontalAlignment: Center,
+                VerticalAlignment: Center
+              )
+            ),
+            Sounds: $C.@ButtonSounds
+          );
+          Text: "NO";
+        }
+
+        Label {
+          FlexWeight: 1;
+        }
+      }
+    }
+  }
+}

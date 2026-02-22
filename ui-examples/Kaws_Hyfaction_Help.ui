@@ -1,0 +1,47 @@
+$C = "../Common.ui";
+
+$C.@PageOverlay {
+  $C.@Container {
+    Anchor: (Width: 640, Height: 669);
+
+    #Title {
+      Group {
+        Background: (Color: #1e3a5e);
+        Anchor: (Height: 48);
+        Padding: (Left: 20, Right: 20);
+        Label {
+          Style: (
+            FontSize: 20,
+            RenderBold: true,
+            TextColor: #ffffff,
+            HorizontalAlignment: Center,
+            VerticalAlignment: Center
+          );
+          Text: "HyFaction - Commandes";
+          Anchor: (Horizontal: 0, Vertical: 0);
+        }
+      }
+    }
+
+    #Content {
+      LayoutMode: Left;
+      Padding: (Left: 20, Right: 20, Top: 20, Bottom: 20);
+
+      Group #Main {
+        LayoutMode: Top;
+        FlexWeight: 1;
+
+        Group #CommandList {
+          Anchor: (Width: 600);
+          FlexWeight: 1;
+          LayoutMode: TopScrolling;
+          ScrollbarStyle: $C.@DefaultScrollbarStyle;
+          Background: (Color: #1a2a3a);
+          Padding: (Left: 12, Right: 8, Top: 8, Bottom: 8);
+        }
+      }
+    }
+  }
+}
+
+$C.@BackButton {}

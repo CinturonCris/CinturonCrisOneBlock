@@ -1,0 +1,261 @@
+$C = "../Common.ui";
+
+$C.@PageOverlay {
+  $C.@Container {
+    Anchor: (Width: 700, Height: 650);
+
+    #Title {
+      Group {
+        Background: (Color: #1e3a5e);
+        Anchor: (Height: 48);
+        Padding: (Left: 20, Right: 20);
+        Label {
+          Style: (
+            FontSize: 20,
+            RenderBold: true,
+            TextColor: #ffffff,
+            HorizontalAlignment: Center,
+            
+          );
+          Text: "WIKI - CLAIMS";
+          Anchor: (Horizontal: 0, Vertical: 0);
+        }
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+      Padding: (Left: 24, Right: 24, Top: 20, Bottom: 20);
+
+      Group #ContentSection {
+        LayoutMode: TopScrolling;
+        FlexWeight: 1;
+        Background: (Color: #1a2a3a);
+        Padding: (Left: 16, Right: 16, Top: 16, Bottom: 16);
+        ScrollbarStyle: $C.@DefaultScrollbarStyle;
+
+        Label {
+          Style: (
+            FontSize: 18,
+            RenderBold: true,
+            TextColor: #ffffff,
+            
+          );
+          Text: "Claiming Chunks:";
+          Anchor: (Width: 620, Height: 28);
+          Padding: (Left: 4, Bottom: 12);
+        }
+
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de,
+            
+          );
+          Text: "1. Stand in the chunk you want to claim";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "2. Use /hf chunk or click CLAIM button in /hf menu";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "3. Each claim costs 2 power";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "4. Power gained by killing players";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 8);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "You can see claimed chunks on the world map!";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 16);
+        }
+
+        Label {
+          Style: (
+            FontSize: 18,
+            RenderBold: true,
+            TextColor: #ffffff,
+            
+          );
+          Text: "Claim Protection:";
+          Anchor: (Width: 620, Height: 28);
+          Padding: (Left: 4, Bottom: 12);
+        }
+
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de,
+            
+          );
+          Text: "Protected from:";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Block breaking (except faction/allies)";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Block placing (except faction/allies)";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Block interaction (except faction/allies)";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Fluid placement (water, lava, etc.)";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 8);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "Enemies and neutrals cannot build!";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 16);
+        }
+
+        Label {
+          Style: (
+            FontSize: 18,
+            RenderBold: true,
+            TextColor: #ffffff,
+            
+          );
+          Text: "Power & Limits:";
+          Anchor: (Width: 620, Height: 28);
+          Padding: (Left: 4, Bottom: 12);
+        }
+
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de,
+            
+          );
+          Text: "• 2 power needed per claim";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Power regenerates over time";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Max claims limited by power and config";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Unclaim chunks to get power back";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 8);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "Check config.json for power settings!";
+          Anchor: (Width: 620);
+          Padding: (Bottom: 16);
+        }
+      }
+
+      Group #BottomRow {
+        LayoutMode: Left;
+        Anchor: (Height: 40);
+        Padding: (Top: 10);
+
+        TextButton #BackBtn {
+          Anchor: (Width: 80, Height: 32, Vertical: 0);
+          Style: TextButtonStyle(
+            Default: (
+              LabelStyle: (
+                FontSize: 13,
+                RenderBold: true,
+                TextColor: #c8d8e8,
+                HorizontalAlignment: Center,
+                
+              )
+            ),
+            Hovered: (
+              Background: (Color: #3a4a5a),
+              LabelStyle: (
+                TextColor: #ffffff
+              )
+            ),
+            Sounds: $C.@ButtonSounds
+          );
+          Text: "< Back";
+        }
+
+        Label {
+          FlexWeight: 1;
+        }
+      }
+    }
+  }
+}
+
+$C.@BackButton {}
+

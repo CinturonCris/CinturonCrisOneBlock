@@ -1,0 +1,11 @@
+org.CinturonCris.plugin
+org.CinturonCris.plugin.commands
+org.CinturonCris.plugin.commands.subcommand
+org.CinturonCris.plugin.config
+org.CinturonCris.plugin.economy
+org.CinturonCris.plugin.oneblock
+org.CinturonCris.plugin.pickup
+org.CinturonCris.plugin.scoreboard
+org.CinturonCris.plugin.spawn
+org.CinturonCris.plugin.ui
+org.CinturonCris.plugin.util

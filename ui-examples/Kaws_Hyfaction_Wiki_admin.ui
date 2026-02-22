@@ -1,0 +1,347 @@
+$C = "../Common.ui";
+
+$C.@PageOverlay {
+  $C.@Container {
+    Anchor: (Width: 700, Height: 650);
+
+    #Title {
+      Group {
+        Background: (Color: #1e3a5e);
+        Anchor: (Height: 48);
+        Padding: (Left: 20, Right: 20);
+        Label {
+          Style: (
+            FontSize: 20,
+            RenderBold: true,
+            TextColor: #ffffff,
+            HorizontalAlignment: Center,
+            
+          );
+          Text: "WIKI - ADMIN";
+          Anchor: (Horizontal: 0, Vertical: 0);
+        }
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+      Padding: (Left: 24, Right: 24, Top: 20, Bottom: 20);
+
+      Group #ContentSection {
+        LayoutMode: TopScrolling;
+        FlexWeight: 1;
+        Background: (Color: #1a2a3a);
+        Padding: (Left: 16, Right: 16, Top: 16, Bottom: 16);
+        ScrollbarStyle: $C.@DefaultScrollbarStyle;
+
+        Label {
+          Style: (
+            FontSize: 18,
+            RenderBold: true,
+            TextColor: #ffffff,
+            
+          );
+          Text: "Admin Menu:";
+          Anchor: (Width: 620, Height: 28);
+          Padding: (Left: 4, Bottom: 12);
+        }
+
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de,
+            
+          );
+          Text: "Use /hf admin to open admin menu";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "Requires OP or hyfaction.admin permission";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 8);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "Features:";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Manage safe zones";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Claim/unclaim chunks (unlimited)";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Admin chunk GUI";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Toggle bypass mode";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 16);
+        }
+
+        Label {
+          Style: (
+            FontSize: 18,
+            RenderBold: true,
+            TextColor: #ffffff,
+            
+          );
+          Text: "Safe Zones:";
+          Anchor: (Width: 620, Height: 28);
+          Padding: (Left: 4, Bottom: 12);
+        }
+
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de,
+            
+          );
+          Text: "Create protected areas where:";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• PvP is disabled";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Building is disabled";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Perfect for spawn/towns";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 8);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "Use /hf admin-safezone-add to create";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "Safe zones appear on world map!";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 16);
+        }
+
+        Label {
+          Style: (
+            FontSize: 18,
+            RenderBold: true,
+            TextColor: #ffffff,
+            
+          );
+          Text: "Bypass Mode:";
+          Anchor: (Width: 620, Height: 28);
+          Padding: (Left: 4, Bottom: 12);
+        }
+
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de,
+            
+          );
+          Text: "When enabled, admins can:";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Edit any chunk (even if claimed)";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Break/place blocks anywhere";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "• Useful for server maintenance";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 8);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "Toggle in /hf admin menu!";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 16);
+        }
+
+        Label {
+          Style: (
+            FontSize: 18,
+            RenderBold: true,
+            TextColor: #ffffff,
+            
+          );
+          Text: "Admin Commands:";
+          Anchor: (Width: 620, Height: 28);
+          Padding: (Left: 4, Bottom: 12);
+        }
+
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de,
+            
+          );
+          Text: "/hf admin - Open admin menu";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "/hf admin-safezone-add - Create safe zone";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "/hf admin-safezone-remove - Remove safe zone";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "/hf admin-chunk - Admin chunk GUI";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "/hf admin-claim - Claim chunk (unlimited)";
+          Anchor: (Width: 620);
+          Padding: (Left: 4, Bottom: 2);
+        }
+        Label {
+          Style: (
+            FontSize: 13,
+            TextColor: #b0c4de
+          );
+          Text: "/hf admin-unclaim - Unclaim chunk";
+          Anchor: (Width: 620);
+          Padding: (Bottom: 16);
+        }
+      }
+
+      Group #BottomRow {
+        LayoutMode: Left;
+        Anchor: (Height: 40);
+        Padding: (Top: 10);
+
+        TextButton #BackBtn {
+          Anchor: (Width: 80, Height: 32, Vertical: 0);
+          Style: TextButtonStyle(
+            Default: (
+              LabelStyle: (
+                FontSize: 13,
+                RenderBold: true,
+                TextColor: #c8d8e8,
+                HorizontalAlignment: Center,
+                
+              )
+            ),
+            Hovered: (
+              Background: (Color: #3a4a5a),
+              LabelStyle: (
+                TextColor: #ffffff
+              )
+            ),
+            Sounds: $C.@ButtonSounds
+          );
+          Text: "< Back";
+        }
+
+        Label {
+          FlexWeight: 1;
+        }
+      }
+    }
+  }
+}
+
+$C.@BackButton {}
+

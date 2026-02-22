@@ -1,0 +1,65 @@
+$C = "../Common.ui";
+Group {
+  LayoutMode: Left;
+  Anchor: (Height: 36, Bottom: 3);
+  Background: (Color: #2a3a4a);
+  Padding: (Top: 5, Bottom: 5, Left: 12, Right: 12);
+
+  TextButton #FactionNameBtn {
+    Anchor: (Width: 220, Height: 26, Vertical: 0);
+    Background: (Color: #00000000);
+    Style: TextButtonStyle(
+      Default: (
+        LabelStyle: (
+          FontSize: 14,
+          RenderBold: true,
+          TextColor: #ffffff,
+          VerticalAlignment: Center
+        )
+      ),
+      Hovered: (
+        LabelStyle: (
+          TextColor: #e0e7ff
+        )
+      ),
+      Sounds: $C.@ButtonSounds
+    );
+    Text: "Faction Name";
+  }
+
+  Label #MemberCount {
+    Style: (
+      FontSize: 13,
+      TextColor: #c8d8e8,
+      HorizontalAlignment: Center,
+      VerticalAlignment: Center
+    );
+    Anchor: (Width: 90, Vertical: 0);
+  }
+
+  Label #PowerCount {
+    Style: (
+      FontSize: 13,
+      TextColor: #c8d8e8,
+      HorizontalAlignment: Center,
+      VerticalAlignment: Center
+    );
+    Anchor: (Width: 90, Vertical: 0);
+  }
+
+  Group #RelationBadge {
+    Anchor: (Width: 110, Height: 24, Vertical: 0);
+    Background: (Color: #5a5a5a);
+    Label #RelationText {
+      Style: (
+        FontSize: 11,
+        RenderBold: true,
+        TextColor: #ffffff,
+        HorizontalAlignment: Center,
+        VerticalAlignment: Center
+      );
+      Anchor: (Horizontal: 0, Vertical: 0);
+      Text: "NEUTRAL";
+    }
+  }
+}

@@ -1,0 +1,118 @@
+$C = "../Common.ui";
+Group {
+  LayoutMode: Left;
+  Anchor: (Height: 32, Bottom: 3);
+  Background: (Color: #2a3a4a);
+  Padding: (Top: 4, Bottom: 4, Left: 10, Right: 10);
+
+  Label #FactionName {
+    Style: (
+      FontSize: 13,
+      RenderBold: true,
+      TextColor: #ffffff,
+      VerticalAlignment: Center
+    );
+    Anchor: (Width: 300, Vertical: 0);
+  }
+
+  Label {
+    FlexWeight: 1;
+  }
+
+  Group #ButtonsRow {
+    LayoutMode: Left;
+    Anchor: (Vertical: 0);
+
+    TextButton #AllyBtn {
+      Anchor: (Width: 60, Height: 26);
+      Background: (Color: #3a7a3a);
+      Style: TextButtonStyle(
+        Default: (
+          LabelStyle: (
+            FontSize: 11,
+            RenderBold: true,
+            TextColor: #ffffff,
+            HorizontalAlignment: Center,
+            VerticalAlignment: Center
+          )
+        ),
+        Hovered: (
+          Background: (Color: #4a9a4a),
+          LabelStyle: (
+            FontSize: 11,
+            RenderBold: true,
+            TextColor: #ffffff,
+            HorizontalAlignment: Center,
+            VerticalAlignment: Center
+          )
+        ),
+        Sounds: $C.@ButtonSounds
+      );
+      Text: "ALLY";
+    }
+
+    Group {
+      Anchor: (Width: 6);
+    }
+
+    TextButton #NeutralBtn {
+      Anchor: (Width: 70, Height: 26);
+      Background: (Color: #5a5a5a);
+      Style: TextButtonStyle(
+        Default: (
+          LabelStyle: (
+            FontSize: 11,
+            RenderBold: true,
+            TextColor: #ffffff,
+            HorizontalAlignment: Center,
+            VerticalAlignment: Center
+          )
+        ),
+        Hovered: (
+          Background: (Color: #6a6a6a),
+          LabelStyle: (
+            FontSize: 11,
+            RenderBold: true,
+            TextColor: #ffffff,
+            HorizontalAlignment: Center,
+            VerticalAlignment: Center
+          )
+        ),
+        Sounds: $C.@ButtonSounds
+      );
+      Text: "NEUTRAL";
+    }
+
+    Group {
+      Anchor: (Width: 6);
+    }
+
+    TextButton #EnemyBtn {
+      Anchor: (Width: 60, Height: 26);
+      Background: (Color: #7a3a3a);
+      Style: TextButtonStyle(
+        Default: (
+          LabelStyle: (
+            FontSize: 11,
+            RenderBold: true,
+            TextColor: #ffffff,
+            HorizontalAlignment: Center,
+            VerticalAlignment: Center
+          )
+        ),
+        Hovered: (
+          Background: (Color: #9a4a4a),
+          LabelStyle: (
+            FontSize: 11,
+            RenderBold: true,
+            TextColor: #ffffff,
+            HorizontalAlignment: Center,
+            VerticalAlignment: Center
+          )
+        ),
+        Sounds: $C.@ButtonSounds
+      );
+      Text: "ENEMY";
+    }
+  }
+}
